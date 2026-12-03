@@ -5,7 +5,7 @@ const letter = document.getElementById("letter");
 const emojiContainer = document.getElementById("emojiContainer");
 const music = document.getElementById("bgMusic");
 
-const emojis = ["🌸","🎓","✨","💖","🎉","🌷"];
+const emojis = ["🌸", "🌼", "✨", "💖", "🎉", "🌷"];
 
 function createEmoji(){
 
@@ -14,7 +14,7 @@ function createEmoji(){
 
     emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
 
-    // ❌ center "no emoji zone"
+    // center "no emoji zone"
     const letter = document.getElementById("letter");
     const rect = letter.getBoundingClientRect();
 
@@ -53,7 +53,7 @@ flowerBtn.addEventListener("click", () => {
     setInterval(createEmoji, 250);
 
     // Set volume (10%)
-    music.volume = 0.1;
+    music.volume = 0.2;
 
     // play music
     music.play();
