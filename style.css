@@ -12,6 +12,7 @@
     inset:0;
     background:#000;
     z-index:-2;
+    overflow:hidden;
 }
 
 .img{
@@ -19,6 +20,7 @@
     width: 50%;
     height:100%;
     background-size:cover;
+    background-repeat:no-repeat;
     background-position:center;
     opacity:0.7;
 }
@@ -164,6 +166,19 @@
 /* ================= MOBILE ================= */
 
 @media(max-width:600px){
+    /* Keep the two photos in a landscape composition on phones. */
+    .bg{
+        inset:0 0 auto;
+        width:100%;
+        height:min(56.25vw, 360px);
+        min-height:220px;
+    }
+
+    .img{
+        height:100%;
+        width:50%;
+    }
+
     .envelope{
         width:90vw;
         height:220px;
